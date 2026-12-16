@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAFAFC;
+  --foreground: #1E293B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: #6D28D9;
+  --color-accent: #FF5A5F;
+  --color-ink: #1E293B;
+  --color-surface: #FAFAFC;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}

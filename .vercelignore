@@ -1,0 +1,14 @@
+server.js
+node_modules/
+tests/
+test-results/
+reports/
+fixtures/
+pages/
+utils/
+test-data/
+tools/
+screenshots/
+playwright.config.ts
+tsconfig.json
+
