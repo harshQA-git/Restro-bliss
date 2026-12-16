@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Enterprise-grade Playwright TypeScript Automation Framework for SauceDemo",
   "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
     "test": "playwright test --project=chromium",
     "test:all-browsers": "playwright test",
     "test:headed": "playwright test --project=chromium --headed",

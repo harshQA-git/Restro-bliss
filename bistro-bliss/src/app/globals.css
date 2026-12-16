@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #2c2f24;
+  --bistro-cream: #f9f9f7;
+  --bistro-crimson: #ad343e;
+  --bistro-charcoal: #474747;
+  --bistro-ink: #2c2f24;
+  --bistro-olive: #414536;
+  --bistro-muted: #737865;
+  --bistro-sage: #dbdfd0;
+  --bistro-footer: #adb29e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-playfair), Georgia, serif;
+}

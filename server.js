@@ -68,3 +68,5 @@ server.listen(PORT, '0.0.0.0', () => {
   console.log(`Brand Preview available at: http://localhost:${PORT}/assets/brand-preview.html`);
 });
 
+module.exports = server;
+
