@@ -10,5 +10,5 @@ test-data/
 tools/
 screenshots/
 playwright.config.ts
-tsconfig.json
+
 
