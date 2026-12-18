@@ -6,7 +6,7 @@ export default function BlogPage() {
     <section className="bg-[#F9F9F7] pb-28 pt-16 sm:pt-[85px]">
       <div className="mx-auto max-w-[1296px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-[660px] text-center">
-          <h1 className="font-display text-[48px] font-normal leading-[1.02] text-[#2C2F24] sm:text-[100px] sm:leading-[96px]">
+          <h1 className="font-display text-[40px] font-normal leading-[1.08] text-[#2C2F24] sm:text-[64px] sm:leading-[70px]">
             Our Blog &amp; Articles
           </h1>
           <p className="mt-5 text-[18px] leading-[28px] text-[#414536]">

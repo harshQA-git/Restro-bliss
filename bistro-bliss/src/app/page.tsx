@@ -41,7 +41,7 @@ export default function HomePage() {
         />
 
         <div className="relative z-10 mx-auto max-w-[680px] px-4 py-20 text-center sm:px-6">
-          <h1 className="font-display text-[48px] font-normal leading-[1.02] text-[#2C2F24] sm:text-[76px] lg:text-[100px] lg:leading-[96px]">
+          <h1 className="font-display text-[40px] font-normal leading-[1.08] text-[#2C2F24] sm:text-[64px] sm:leading-[70px]">
             Best food for
             <br />
             your taste

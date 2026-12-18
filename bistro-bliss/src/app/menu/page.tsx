@@ -9,7 +9,7 @@ export default function MenuPage() {
       <section className="bg-white pb-24 pt-16 sm:pt-[85px]">
         <div className="mx-auto max-w-[1296px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-[557px] text-center">
-            <h1 className="font-display text-[56px] font-normal leading-[1] text-[#2C2F24] sm:text-[100px] sm:leading-[96px]">
+            <h1 className="font-display text-[40px] font-normal leading-[1.08] text-[#2C2F24] sm:text-[64px] sm:leading-[70px]">
               Our Menu
             </h1>
             <p className="mt-5 text-[18px] leading-[28px] text-[#495460]">
